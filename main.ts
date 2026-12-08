@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = `$LEAF: the coin that does nothing — no roadmap, no utility, no mercy. Buy it for the meme, hold it for the chaos, sell it before your group chat does.`;
+const entry = `$LEAF: the coin that does nothing — no roadmap, no utility, no mercy. Buy it for the meme, hold it for the chaos, sell it before the group chat does.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
